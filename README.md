@@ -182,6 +182,15 @@ Here is a comprehensive example:
       }
     },
     {
+      "name": "z-ai-coding-plan",
+      "api_base_url": "https://api.z.ai/api/coding/paas/v4/chat/completions",
+      "api_key": "",
+      "models": [
+        "glm-4.5-air",
+        "glm-4.6"
+      ]
+    },
+    {
       "name": "aihubmix",
       "api_base_url": "https://aihubmix.com/v1/chat/completions",
       "api_key": "sk-",
